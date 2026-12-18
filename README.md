@@ -22,6 +22,10 @@ This project analyses employee data to understand workforce demographics, employ
 - Attrition rate distribution by work arrangement.
 - Dashboard Interaction <a href="https://github.com/Cyril-DataViz/HR-Employees-Attrition-Rate-Analysis/blob/main/Screenshot%202026-11-26%20104945.png">View Dashboard</a>.
 
+## Dashboard
+
+<img width="767" height="495" alt="Screenshot 2026-11-26 104945" src="https://github.com/user-attachments/assets/b55ab9b0-ad9b-45cd-99bd-cc34ec262ed2" />
+
 ## Key Findings
 - Causes of employee attrition.
 Better compensation is the leading recorded reason for employees leaving, accounting for 16 out of 60 exits. Career growth is second, with 13 exits. Together, these two reasons account for 29 employees, or 48.33% of all recorded exits.
@@ -45,10 +49,6 @@ Remote employees have the highest attrition rate at 11.61%, On-site employees ha
 - Investigate departments with high attrition: Customer Support, Operations and Sales should be prioritized. Conduct employee surveys and exit interviews to identify specific problems
 
 - Investigate whether remote employees receive adequate support and communication.
-
-## Dashboard
-
-<img width="767" height="495" alt="Screenshot 2026-11-26 104945" src="https://github.com/user-attachments/assets/b55ab9b0-ad9b-45cd-99bd-cc34ec262ed2" />
 
 ## Tool Used
 - Power Bi
