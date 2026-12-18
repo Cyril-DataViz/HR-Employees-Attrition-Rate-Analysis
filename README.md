@@ -6,17 +6,12 @@ This project analyses employee data to understand workforce demographics, employ
 - <a href="https://github.com/Cyril-DataViz/HR-Employees-Attrition-Rate-Analysis/blob/main/hr_dataset.xlsx">Dataset</a>
 
 ## Business Objectives & KPIs
--Understand the different causes for attrition.
-
--Analyse employee attrition within different Age groups.
-
--Identify department affected most by attrition.
-
--Understand employee educational level with the most attrition rate.
-
--Which employee work arrangement has the most attrition rate.
-
--Provide recommendations for improving employee retention.
+- Understand the different causes for attrition.
+- Analyse employee attrition within different Age groups.
+- Identify department affected most by attrition.
+- Understand employee educational level with the most attrition rate.
+- Which employee work arrangement has the most attrition rate.
+- Provide recommendations for improving employee retention.
 
 ## Analysis Performed (KPIs)
 -Attrition rate calculation
