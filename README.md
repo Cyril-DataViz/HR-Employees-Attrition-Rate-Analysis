@@ -14,12 +14,12 @@ This project analyses employee data to understand workforce demographics, employ
 - Provide recommendations for improving employee retention.
 
 ## Analysis Performed (KPIs)
-- Attrition rate calculation
-- Causes for attrition
-- Attrition rate distribution by age group
-- Attrition rate distribution by department
-- Attrition rate distribution by Educational Level
-- Attrition rate distribution by work arrangement
+- Attrition rate calculation.
+- Causes for attrition.
+- Attrition rate distribution by age group.
+- Attrition rate distribution by department.
+- Attrition rate distribution by Educational Level.
+- Attrition rate distribution by work arrangement.
 
 - Dashboard Interaction <a href="https://github.com/Cyril-DataViz/HR-Employees-Attrition-Rate-Analysis/blob/main/Screenshot%202026-11-26%20104945.png">View Dashboard</a>
 
