@@ -20,8 +20,7 @@ This project analyses employee data to understand workforce demographics, employ
 - Attrition rate distribution by department.
 - Attrition rate distribution by Educational Level.
 - Attrition rate distribution by work arrangement.
-
-- Dashboard Interaction <a href="https://github.com/Cyril-DataViz/HR-Employees-Attrition-Rate-Analysis/blob/main/Screenshot%202026-11-26%20104945.png">View Dashboard</a>
+- Dashboard Interaction <a href="https://github.com/Cyril-DataViz/HR-Employees-Attrition-Rate-Analysis/blob/main/Screenshot%202026-11-26%20104945.png">View Dashboard</a>.
 
 ## Key Findings
 - Causes of employee attrition.
