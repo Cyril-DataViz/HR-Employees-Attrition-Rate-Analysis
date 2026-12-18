@@ -5,6 +5,9 @@ This project analyses employee data to understand workforce demographics, employ
 ## Dataset used
 - <a href="https://github.com/Cyril-DataViz/HR-Employees-Attrition-Rate-Analysis/blob/main/hr_dataset.xlsx">Dataset</a>
 
+<img width="1360" height="768" alt="Dataset" src="https://github.com/user-attachments/assets/c5c041f0-b9c3-41b8-9d73-99e18e140b92" />
+
+
 ## Business Objectives & KPIs
 - Understand the different causes for attrition.
 - Analyse employee attrition within different Age groups.
