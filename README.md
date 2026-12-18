@@ -2,6 +2,9 @@
 ## Project Objective
 This project analyses employee data to understand workforce demographics, employee distribution and attrition patterns.
 
+## Dataset used
+- <a href="https://github.com/Cyril-DataViz/HR-Employees-Attrition-Rate-Analysis/blob/main/hr_dataset.xlsx">Dataset</a>
+
 ## Business Objectives & KPIs
 -Understand the different causes for attrition.
 
